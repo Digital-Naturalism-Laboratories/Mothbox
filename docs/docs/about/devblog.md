@@ -5,6 +5,202 @@ parent: About the Mothbox
 has_children: false
 nav_order: 7
 ---
+# 2026 - Dec - 09
+**Awesome New Features: Pseudo Global Shutter. Compatibility with Antenna!** *(from our [email newsletter](https://us20.campaign-archive.com/?u=4c29b4f7a39e89dd012b35960&id=a03ca6d973))*
+
+<img src="/assets/images/devblog/2026-12-09-01.jpg" width="612" alt="Insects photographed in Australia with the Pseudo Global Shutter" />
+
+(Above: Image from Cam in Australia using the Pseudo Global Shutter!)
+
+We made a TON of improvements to the Mothbox’s functions and processing thanks to the help from outside users (like Cam and their first cool tests of pseudo global shutters (photo above and more below)). I’ll try to walk you through just some of this awesomeness!
+
+Thanks to [Seeedstudio and its Opendatalogger](https://opendatalogger.tech/) project for supporting us to bring you all these awesome updates to the devices!
+
+## Firmware 6.1.4
+
+Our biggest batch of firmware changes to date! [You can get the latest firmware now here!](https://drive.google.com/drive/u/0/folders/1HC51RJrwnstzZ3-TOukehYv-SQ9xLm6G) This will give your Mothbox the features below!
+
+## Stop Motion Blur Flat with Pseudo Global Shutter!
+
+On the GOSH Forums in a post about our replicator, Chris Gould, who was auditing Mothbox builds, [a user from Australia named Cam shared a lot of great stuff!](https://forum.openhardware.science/t/replicator-team-mothbox-pro/7550/40?u=hikinghack) Most notably, they tested out an idea to make a pseudo global shutter. With cameras for most digital devices, they read their sensor one line at a time, so fast moving objects can get smeared. We try to minimize that by taking as fast of a picture as possible, but our moths can zip by really fast. An idea I have been wanting to try out was to kind of trick the sensor into taking a long exposure photo in darkness, where you just flash the LEDs on really quick while all the lines of the sensor are exposing. Cam DID IT! And the results were so good I spent a lot of time building an automated Pseudo Global Shutter into our firmware as the default way of taking photos!
+
+<img src="/assets/images/devblog/2026-12-09-02.jpg" width="299" alt="Insect photographed with a regular rolling shutter" /> <img src="/assets/images/devblog/2026-12-09-03.jpg" width="300" alt="Insect photographed with the Pseudo Global Shutter" />
+
+(Regular rolling shutter on the left, and Pseudo Global Shutter on the right (from Cam))
+
+<img src="/assets/images/devblog/2026-12-09-04.jpg" width="612" alt="Rolling shutter photo of insects in front of a spinning fan" />
+
+(A regular rolling shutter photo of insects in front of a fan. Notice the fan blades turn into a series of horizontal stripes)
+
+<img src="/assets/images/devblog/2026-12-09-05.jpg" width="612" alt="Pseudo Global Shutter photo of the same fan, blades frozen" />
+
+(The same setup a moment later taking a photo with the Pseudo Global Shutter. The fast moving fan blades have STOPPED! There is a bit of motion blur on the edges of the fan blade, but it’s much easier to see their structure!)
+
+<img src="/assets/images/devblog/2026-12-09-06.jpg" width="612" alt="Color and sharpness comparison between Pseudo Global Shutter and regular photos" />
+
+(The color ends up a bit more natural (on the left) in the Pseudo Global Shutter also because we flicker off the attractor light when taking a photo. The sharpness of the images seems intact as well despite a slight bump in gain)
+
+**How it works**
+
+When a rolling shutter-type camera (most non-DSLR cameras you see in phones and such) takes a photo, there is a lag in reading the sensors at each pixel. The pixels near the top of the frame get read first, and those near the bottom get read slightly later. This means if an object is moving really fast, it can become blurry or distorted in weird ways.
+
+<img src="/assets/images/devblog/2026-12-09-07.jpg" width="612" alt="Hand-drawn diagram: a rolling shutter reads rows 0 to 7000 over 384 ms, so different rows capture different moments" />
+
+Cameras with true global shutters literally have a little flap that physically blocks the light from entering the sensor to make sure only light from a small window of time actually hits the sensor (this is the little clicky sound you hear when you take a photo with a fancy DSLR camera).
+
+Since we don’t have a physical shutter, there’s a trick you can do **but only in dark photos**. What you do is, you set your pixels to expose for longer amounts of time so that each row overlaps, creating a point in time in the middle where all the pixels are being exposed simultaneously. Then, while everything is in darkness, you trigger the flash to fire at the exact moment in the middle of all the lines being exposed so that all the sensors receive photons at the exact same moment.
+
+<img src="/assets/images/devblog/2026-12-09-08.jpg" width="612" alt="Hand-drawn diagram: long row exposures overlap for 60 ms, and a 0.4 ms flash fires in that window" />
+
+This is actually a technique first created by the film pioneer Étienne-Jules Marey in 1864 who studied insect movement by restraining them in dark rooms under a strobe light. And we based the logo of our lab off that!
+
+<img src="/assets/images/devblog/2026-12-09-09.png" width="612" alt="Marey's 1864 insect strobe series and how our lab logo grew out of it (2012 to 2015)" />
+
+**Breakdown of this new feature:**
+
+- Mothbox Pro only
+- The Mothbeams switch off for about 1.4 s, and a 400 µs flash fires while every row of the sensor is exposing. This freezes moving insects with no rolling-shutter smear.
+- Falls back automatically to a normal photo in bright ambient light, after a missed flash, or on a DIY.
+- Can change details in the settings editor: on/off, flash length, ambient limit, timing mode and optional light-sensor check, in camera_settings.csv and the camera settings editor.
+- EXIF: records how each photo was taken (pulse, exposure, gain, ambient level, time the Mothbeams were off), or why it fell back to a normal photo.
+- Device type in the EXIF. Every photo records which device took it. A device chosen in the settings editor goes in with its full description: type, attractors, targets, sensors and power source.
+
+## Cloud Upload
+
+The most requested feature has been automated cloud uploading for long term Mothbox deployment stations. We got the basics going and tested for you! When you set up your Mothbox with the handy-dandy mothbox_settings_editor.html that’s on the SD card of your Mothbox image, there is now a section to set up automated cloud upload. We use a Hetzner Storage Box (as it is the cheapest and apparently eco-friendly way to store data we have been seeing), over SFTP, but you can use a variety of other credentials.
+
+This will only work in “Hi Power” mode which keeps your Mothbox running all the time, because otherwise the Mothbox is trying to conserve energy.
+
+<img src="/assets/images/devblog/2026-12-09-10.jpg" width="612" alt="Cloud upload section of the Mothbox settings editor" />
+
+**Breakdown of how this feature works:**
+
+- Built-in upload with rclone. It supports SFTP, FTPS, FTP, WebDAV, S3, or any rclone remote via rclone.conf (Google Drive, Dropbox and others). Tested on a Hetzner Storage Box.
+- Runs in HI POWER mode, between capture windows by default, with an adjustable interval and an optional speed limit.
+- Photos leave the “photos/” folder only once every enabled backup has them, USB and cloud. A box without a USB stick can use the cloud as its only backup.
+- A status file on the server shows the last upload, photos waiting, free space and software version.
+
+## Pi 5 1GB Works!
+
+I hacked into how we take photos and did some finagling and now the firmware will let you use a Pi 5 1GB version (previously this was only possible with a minimum of 2GB). This work was motivated by the fact that all the silly AI stuff has skyrocketed the price of RAM. The Pis I was using to make the Mothbox with 2 years ago are 2-3 times more expensive than previously. Also sometimes different variants of the Pis are out of stock, so I tried to add more possibilities to the build!
+
+<img src="/assets/images/devblog/2026-12-09-11.png" width="612" alt="Price comparison of an 8GB and a 1GB Raspberry Pi 5 in Canadian dollars" />
+
+(Compare prices of an 8GB Pi vs a 1GB Pi in Canadian Dollars!)
+
+## Firmware Settings Changes and Updates
+
+- New hi_power_always setting: turns HI POWER on whenever the Active switch is on. This is how a DIY, which has no HI switch, gets the ability to have a HI POWER mode.
+- New gps setting, off by default. It skips the 10-second GPS wait at every boot unless a GPS module is installed (and a user manually switches this on). This makes for a faster boot time.
+- Power source on the display: if the device's power source has no battery (grid, solar), the display shows the **input voltage** instead of a battery gauge.
+- Settings editor: new fields for HI POWER, cloud upload, GPS, device type and power sources.
+- The schedule summary now says "session" and "capture window" (more on this below).
+
+## Regular Coin Cell RTC
+
+The Pi needs a small battery to run its built-in RTC clock that lets it turn itself off and wake itself up. Generally we use the rechargeable battery from Sparkfun, but global shortages have made some of these rechargeable batteries harder to find. So now you can use a regular coin cell in a case adapter alternatively.
+
+- If you are one of the rare individuals who use a regular, non-rechargeable battery, **you need to disable RTC battery charging** in the Mothbox settings.
+- The firmware will alert you if your non-rechargeable battery is getting too low, but for safety, change these batteries every 3 months.
+
+## Firmware Reliability
+
+- Each Scheduler startup step logs its seconds since boot, so a slow startup is easy to trace.
+- Fixed a false "Unrecognised mode" warning in the boot log.
+- Image prep (prepare_image.sh) now also:
+  - warns if a cloud login is left in the settings;
+  - clears the cloud upload records;
+  - clears the coin cell history;
+  - reports empty or leftover wifi connection files;
+  - shows the hotspot's name and security.
+- The old Pro 5.x and DIY 4.x firmware folders were removed from the repo; Unified is the only firmware.
+- TakePhoto.py's description now explains the full photo sequence.
+- The **mothboxwifi hotspot is now open, with no password.**
+
+## Improvements to Post Classify
+
+Lots of usability tweaks here too! We have been working with the Antenna group to align our data and make it more interoperable. This made some things break, but now, after working with Hubert, I think we have implemented most of the changes and made it easier to use.
+
+<img src="/assets/images/devblog/2026-12-09-12.jpg" width="612" alt="Mothbox data processed by Mothbot and Classify shown in Antenna" />
+
+(Data that was processed by Mothbot and Classify running in Antenna? WHAAA?)
+
+## Naming Conventions
+
+We had to switch up some terminology to help make Antenna and Mothbot play nicer together, and hopefully start establishing standards for what we call these things in this new field. We even created a GitHub repo to try to establish these names. For instance in our [Ontology repo](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#projects) we give an example for defining what a “Project” is (vs deployment or session or capture window).
+
+**Project**
+
+- **Status:** Decided (wording refined 2026-12-02)
+- **Definition:** A collection of data that someone wants to work on and be able to share with others.
+- **Explanation:** A project is the top-level container: it holds one or more [deployments](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#deployment) and everything made from their data. We use “project” rather than “dataset”. People can split a project into several, or merge several into one, when they change how they want to organise their data.
+- **Example:** all the Mothbox deployments from the 2026 Panama survey, processed and identified together
+- **Also called:** Project (Antenna); dataset, dataset package (older Mothbot Classify); datasetID, datasetName (Darwin Core)
+
+**Deployment**
+
+- **Definition:** The top-level event, which users can define for themselves.
+- **Explanation:** By default, a deployment is a device left at a specific site to operate until a person retrieves it. That can be a couple of hours, or weeks, or years. It holds one or more [sessions](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#session), and records the [site](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#site), [location](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#location) and [device](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#device) (see [How the pieces fit together](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#how-the-pieces-fit-together)).
+- **Example:** SnappySloth left at Les Beach Palm from 2026-07-27 to 2026-08-10
+- **Also called:** Deployment (Antenna code, Camtrap DP); Station (Antenna screens)
+
+**Session**
+
+- **Definition:** A user-defined event inside a deployment: a period of time someone is interested in studying.
+- **Explanation:** For Mothbox devices it defaults to one night, from noon to 11:59 the next morning. Antenna's AMI devices have their own default sessions (Antenna starts a new session after a gap of more than 2 hours, by default). A session holds one or more [capture windows](https://github.com/Digital-Naturalism-Laboratories/Automated-Insect-Monitoring-Ontology#capture-window).
+
+  Both the Mothbox tools and Antenna let people define and edit sessions. A tool that receives data with sessions already defined keeps them as they are: for example, Mothbox data with the default nightly sessions keeps those sessions when imported into Antenna, instead of being regrouped by Antenna's gap rule. People can still regroup sessions by hand afterwards.
+- **Example:** one night (noon to 11:59 the next morning); one afternoon; only dusk
+- **Attributes:**
+  - start and end time
+  - how it was defined (a default rule such as nightly-noon-to-noon, or by hand)
+- **Also called:** Session (Antenna screens); Event (Antenna code, roughly one night); night (Mothbot); Event (Darwin Core)
+
+**Capture Window**
+
+- **Definition:** An event inside a session in which source files are captured continuously at a regular interval.
+- **Explanation:** The attractor, if there is one, is usually on during a capture window. A Mothbox session usually has several capture windows, because the device runs on a schedule (by default five stretches of 59 minutes a night). An AMI session usually has one, because AMI traps run all night.
+- **Example:** photos taken every minute from 19:00 to 19:59
+- **Attributes:**
+  - start and end time
+  - capture interval (time between captures)
+- **Also called:** session (older Mothbox firmware settings)
+
+<img src="/assets/images/devblog/2026-12-09-13.png" width="612" alt="Hierarchy: deployment, session, capture window, capture" />
+
+So when referring to the data we can more accurately talk about a **project** that consists of several **deployments** which had several experimental **sessions** which were comprised of a set of photographic **capture windows** taking series of **source images** at regular intervals. This helps us make bigger aspects of the data a bit easier to handle and program around.
+
+## Big Thing: Folder Organization
+
+There are still no real standards for organizing automated insect data. Since last year though, we have been working with lots of groups to organize our language and subsequently how we organize and label data.
+
+Before, it could be confusing how to organize your data and what to choose in the post processing software.
+
+**The challenge: flexible organization and portability**
+
+We want everyone to be able to have full control over their data but also easily share it. This is made even trickier by the fact that automated insect monitoring data can get REALLY BIG.
+
+**Here’s our current way of handling it.**
+
+You organize your raw data in folders and subfolders how you see fit. When you go to process the data, you choose a folder which represents your “Project.” The Project, as we defined above, is “A collection of data that someone wants to work on and be able to share with others.” The project folder then gets a subfolder called “_processed” where all the processed (and much smaller) data like thumbnails and metadata and labels live. From there you can arrange your data however you want, and if you want to share it with someone, you can share just the processed side of your data easily!
+
+This works pretty automatically for most ways that people have arranged their Mothbox data, and this should be backwards compatible with how you may have arranged your data before. **If you open up a previous project in Classify and it seems to be taking a while, let the computer cook on it for several minutes, it is likely just updating your data to the latest format.**
+
+So here is the logic for how we handle these definitions in our code once you select a “Project Folder”:
+
+- **Session folder: a folder whose name ends in a date,** with no deeper dated folder inside it.
+  - The photos directly in it are the captures.
+- Deployment: the folder that directly holds session folders. Folders above it (streams, regions) are just folders for organization, never deployments.
+- A session folder sitting directly in the project is its own deployment.
+- Everything else is ignored: maps, site photos, stray photos in a deployment folder, and anything inside a session folder.
+- Any folder can be marked as a session folder by hand in Process, at any time.
+
+## Smaller Things: It’s Easier to Select Data!
+
+When you open Mothbot Process and Classify, there is a more full-featured way to navigate your data! You can also manually mark or exclude which folders count as “session” folders in your data (in case you don’t have the automatically dated folders that come out of your Mothbox).
+
+<img src="/assets/images/devblog/2026-12-09-14.jpg" width="612" alt="Folder picker in Mothbot Process for choosing session folders" />
+
 # 2026 - Sep - 09
 **Unified firmware! New case! New PCB! September \[Mothbox\] Updates!** *(from our [email newsletter](https://us20.campaign-archive.com/home/?u=4c29b4f7a39e89dd012b35960&id=6caba8d984))*
 
