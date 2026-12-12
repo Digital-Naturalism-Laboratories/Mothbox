@@ -201,6 +201,102 @@ When you open Mothbot Process and Classify, there is a more full-featured way to
 
 <img src="/assets/images/devblog/2026-12-09-14.jpg" width="612" alt="Folder picker in Mothbot Process for choosing session folders" />
 
+# 2026 - Nov - 05
+**Montreal Mothbox Workshop! New firmware with nicer display! Detection models and dataset! more \[Mothbox\] updates!** *(from our [email newsletter](https://mailchi.mp/2b3026f5c12e/we-are-mass-manufacturing-mothboxes-preparing-for-ictc-in-peru-18179872))*
+
+<img src="/assets/images/devblog/2026-11-05-01.jpg" width="612" alt="Mosaic of insect cutouts from Mothbox photos" />
+
+## Lucho’s Rainforest Stream Survey
+
+Thanks to support from IVADO and Seeed Studio, we have been self-funding a cool survey directed by Hubert in the Soberania Rainforest in Panama. We are setting sets of Mothboxes near rainforest streams with a matching Mothbox 50 meters away from the stream to compare insect visitors near the water vs deeper in the forest. So far Lucho has been doing tons of great deployments with a whole bunch of Mothboxes old and new!
+
+<img src="/assets/images/devblog/2026-11-05-02.jpg" width="300" alt="Lucho in the rainforest" /> <img src="/assets/images/devblog/2026-11-05-03.jpg" width="300" alt="Map of the stream survey deployments along rainforest streams" />
+
+## Public Dataset and even NEWER Detection Model!
+
+Me and **Michael James Bunsen from the Antenna crew** just shared a big cleaned and revised mixed dataset (with CV models) for insect detection! I mixed many open insect datasets, went through with a fine-toothed comb to also get the tiny bugs, and conformed everything to tight, oriented rectangles for real good bug detecting!
+
+<https://zenodo.org/records/23929656>
+
+Inspired by **David Rolnick** I also included calculations to get a feel for how much energy this all used to create these models. For training on the 8,278 source images with boxes around 153,001 bugs we used about 0.5–4.6 kWh per model (this is like driving an electric car 4-38 kilometers).
+
+Also USING these models uses substantially less energy than training them. Processing a night's worth of high resolution images runs about 0.2 kWh, or roughly heating up a pitcher of tea to boiling. And the cumulative use over the past month of playing around with all these bugs was about 15 kWh total for all the models (and training failures) which is about 1/2 gallon of gasoline.
+
+Thanks to support from **Seeed Studio** and **IVADO** for helping make this happen! And all the other cool groups who shared their insect datasets so that we could combine them!
+
+## Improvements to Classify
+
+A nice usability tweak: Kit found that if you start typing something like "inse" you might be tempted to hit ENTER when "Insecta" is listed as your top choice, but that was instead creating a new morphospecies called "inse".
+
+<img src="/assets/images/devblog/2026-11-05-04.png" width="612" alt="Classify's ID box with Insecta highlighted while typing inse" />
+
+Now we fixed it though, and the UI behaves more like you probably think it should, and the highlighted entry will be what gets entered!
+
+Classify also now has better icons for choosing your folders and lets you choose a species list wherever you want on your computer and it will bundle it with your data.
+
+## Sort Bugs by Color!
+
+Inspired by a visit to the fantastic [**Insectarium de Montréal**](https://www.linkedin.com/company/insectarium-de-montréal/), I implemented a feature in our visualization scripts (in Classify) to be able to sort your bugs by color too!
+
+It gives a fun quick insight into what colors tend to dominate in different places. Here's some examples from Tucson and Krk! (Turns out desert bugs like green and brown, hahaha)
+
+<img src="/assets/images/devblog/2026-11-05-05.jpg" width="612" alt="Insects from one night arranged in a circle sorted by color" />
+
+## Ugly Data Sorting
+
+Some researchers want to see all the beautiful bugs that they encounter! Some researchers really want to note ALLLLLLL THE BUGS, while others maybe just a set of certain insects perhaps above an image quality threshold. You can have it both ways now!
+
+Mothbot Process and Classify will now help you better sort your images by **how ugly they are!** I made a complex "blurriness" metric that finds smears and blurry bugs that you may or may not want to keep, and to help you wade through your data easier! You can quickly check out the ugliest, blurry images and decide if you want to keep them (or perhaps just ID them broadly as “Insecta”).
+
+<img src="/assets/images/devblog/2026-11-05-06.png" width="612" alt="Classify showing detections sorted from blurriest to sharpest" />
+
+## Speedy Post-Processing!
+
+Some MAJOR tweaks to the post-processing! The latest version of Mothbot Process now goes A LOT FASTER! This was due to catching some processing that was redundant behind the scenes, parallelizing some other parts, and the insight that now that I can judge how "ugly" an image is, we can handle the ugliest images a bit differently in a hybrid approach (especially when it comes to pixel mass background subtraction!)
+
+- Detection: 2x faster!
+- Clustering: 4x faster!
+- ID: 4-5x faster!
+- Pixel Mass: 1.4x-1000x faster
+  - I made my own little algorithm that scans the border of a detection for a median color that roughly covers at least 10% of the border (typically a white or black background behind the insect), and then grows inward. It's a rough way to do background subtraction, and not as fancy as the ML versions of the bg subtraction for fine details like mosquito legs, BUT it is 1000x faster! So if you don't care as much about beauty, OR for all the little bug detections that are like little blobs, it works SUPER FAST. So I implemented it as a standalone bg subtraction choice, and have a default option where if your image has a blurriness level over 70 or is less than 150 pixels max on a side, it automatically chooses the super fast algorithm!
+
+## New(er) Unified Firmware! v6.0.4
+
+Try out the [latest firmware here.](https://drive.google.com/drive/u/0/folders/1o3aGB1MZUrNxRoGycFVw_ofUQehrjuqF)
+
+We actually quickly went through a couple iterations of the firmware since last update! There’s a good amount of nice changes such as:
+
+**Display overhaul**
+
+I got a new font that is cleaner and easier to read, and overhauled the organization of the data on your screen. Hopefully this will make using your Mothbox an even smoother experience.
+
+<img src="/assets/images/devblog/2026-11-05-07.jpg" width="300" alt="Old Mothbox e-paper display layout" /> <img src="/assets/images/devblog/2026-11-05-08.jpg" width="300" alt="New Mothbox e-paper display layout with the cleaner font" />
+
+**Better First-Boot Notification**
+
+When a new Mothbox Raspberry Pi image first starts up it takes a bit of time to unpack the compressed file system to your new SD card. This could be confusing to users because it looked like nothing was happening, so now the display tells you what is going on.
+
+<img src="/assets/images/devblog/2026-11-05-09.jpg" width="400" alt="Display reading First boot: unpacking disk. This takes a few minutes. Please wait, do not unplug." />
+
+Finally, we enhanced some of the light behaviors so even in the field you can quickly verify the state of your Mothbox.
+
+**Breakdown of light behaviors**
+
+- 1 SLOOOOW flash = It’s the first boot and your Mothbox is setting itself up, ready to go!
+- 2 Quick flashes = Everything is ok! It is in standby mode, ready to go when the time is right in the schedule
+- 8 SLOW flashes = the camera is not connected properly
+
+If the camera isn’t connected properly, it will also give you an alert on the display now too!
+
+## CrystalCam Project: What’s the Cheapest High Quality Image We Can Get?
+
+Dear hardware hackers: I have a good challenge for you! What's the cheapest way to get a really high quality, high resolution still image (that only needs to be taken once a minute!)? (especially if we can get away from a Raspberry Pi!) [Check out all our thinking here.](https://www.reddit.com/r/embedded/comments/1x3z8rz/highres_lowframerate_lowpower_lowcost_still/)
+
+Basically we need either
+
+1. a microcontroller with enough RAM (~1GB) that is cheaper than a Pi 5 2GB
+2. an array of 4 16MP cams that can sync perfectly that is somehow cheaper than our current setup of a 64MP Arducam + Pi 5 (something like the [wigglegram project](https://www.reddit.com/r/wigglegramProject/))
+
 # 2026 - Sep - 09
 **Unified firmware! New case! New PCB! September \[Mothbox\] Updates!** *(from our [email newsletter](https://us20.campaign-archive.com/home/?u=4c29b4f7a39e89dd012b35960&id=6caba8d984))*
 
