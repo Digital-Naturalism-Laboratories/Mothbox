@@ -9,7 +9,7 @@ If you want, you are now at a stage where you can test if all of your electronic
 {: .note }
 > Before you test, make sure:
 > - Make sure your battery is FULLY CHARGED!
-> - Make sure to [flash the firmware onto your SD card](https://digital-naturalism-laboratories.github.io/Mothbox/docs/usage/initialsetup/#flash-firmware)
+> - Make sure to [flash the firmware onto your SD card](/docs/usage/first_boot/#flash-firmware)
 > - Then proceed!
 
 If your battery is all the way charged, and you have the Pi image flashed to your SD card in your Pi, then you are set to go!
@@ -61,4 +61,4 @@ On the second boot, after a minute or so, the operating system will have loaded 
 
 If something is not lighting up, check the connections you wired up!
 
-If everything is looking good, it's time to start [USING YOUR MOTHBOX](https://digital-naturalism-laboratories.github.io/Mothbox/docs/usage/basic/).
+If everything is looking good, it's time to start [USING YOUR MOTHBOX](/docs/usage/first_boot/#switch-it-on).

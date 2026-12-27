@@ -1,12 +1,46 @@
 ---
 layout: default
-title: Bonus: Training AI
-parent: Hacker Mode
-has_children: true
-nav_order: 9
+title: Train Your Own Detector
+parent: 8. Hacker Mode
+grand_parent: Refining Data
+nav_order: 1
+permalink: /docs/processing/process/hacker/trainingAI/
 ---
-This is not necessary to use for the Mothbot, Post-processing software. This is an advanced, bonus guide for how you can train any kind of open-weighted machine vision model to detect things you want to detect. This guide is just here for additional edification if you are interested in going into deeper customizations on these projects.
 
+# Train Your Own Detector
+{: .no_toc }
+
+This is a bonus guide. You don't need it to use Mothbot. It shows how you can train an open machine vision model to find the things *you* want to find.
+
+* TOC
+{:toc}
+
+# The short version
+{: #short }
+
+If you have used a terminal before, this is how we train our own models now. The scripts are in [`AI/training_scripts`](https://github.com/Digital-Naturalism-Laboratories/Mothbox/tree/main/AI/training_scripts), and each one explains all its options at the top.
+
+1. **Label your photos** in X-AnyLabeling, with rotated boxes. [Here is how](#labelling-images). You don't have to export anything, because the script reads its `.json` files.
+2. **Collect them into a dataset.** This finds all the labeled photos in a folder, and splits them into a part for training and parts for testing:
+
+    ```bash
+    pip install ultralytics opencv-python pillow
+    python3 collect_yolo_training_data.py --source /path/to/photos --output /path/to/dataset --patches
+    ```
+
+    With `--patches`, it also saves a picture of every labeled insect, so you can quickly look for mistakes.
+3. **Train it.** It uses your graphics card if it can, on a PC or a Mac:
+
+    ```bash
+    python3 train_yolo_obb.py --data /path/to/dataset/data.yaml --model s
+    ```
+
+    If it stops, run it again with `--resume`.
+4. **Use it.** The result is a file called `best.pt`. In [Process](/docs/processing/process#detect), press **Browse** under **Detection Model** and choose it.
+
+Everything below is the original, slower guide. It explains what is going on in much more detail. The script names in it are from an older version, but the ideas are the same.
+
+# The full guide
 
 Here's how to build an AI machine vision program from scratch. This will let you use open source projects like YOLO to automatically detect insects in your high resolution photos. This guide will show you the basics of machine learning programs such as setting up your computer, organizing files, training the AI, and processing images.
 

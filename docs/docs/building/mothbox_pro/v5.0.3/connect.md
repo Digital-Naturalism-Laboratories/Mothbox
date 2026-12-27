@@ -160,7 +160,7 @@ Tighten it up so the camera can't move around. You might want to try to wiggle t
 The Pi is a little computer that controls all the functions of the Mothbox!
 
 ## SD
-First put your SD card [(Flashed with the Mothbox software on it)](https://digital-naturalism-laboratories.github.io/Mothbox/docs/usage/initialsetup/#flash-firmware) into your Pi.
+First put your SD card [(Flashed with the Mothbox software on it)](/docs/usage/first_boot/#flash-firmware) into your Pi.
 <img width="918" height="689" alt="image" src="https://github.com/user-attachments/assets/64788b6e-e86a-4509-bc33-5fd064c36fd8" />
 
 ## Real Time Clock Battery (RTC)

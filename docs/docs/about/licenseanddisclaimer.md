@@ -1,10 +1,37 @@
 ---
 layout: default
-title: License and Disclaimer
+title: Licenses and Disclaimers
 parent: About the Mothbox
 has_children: false
 nav_order: 7
 ---
+# Licenses and Disclaimers
+
+Everything in the Mothbox project is open source and shared. Different parts of it use different licenses:
+
+| What | License |
+| :--- | :--- |
+| **Hardware**: circuit boards, cases, laser-cut and 3D printed parts, and other physical designs | [CERN Open Hardware Licence Version 2 - Weakly Reciprocal](#cern-open-hardware-licence-version-2---weakly-reciprocal) (CERN-OHL-W-2.0) |
+| **Code**: the Mothbox firmware, Mothbot Process, Classify, and our other software | [MIT License](#mit-license) |
+| **Cultural works**: the writing, photos, illustrations, diagrams, videos and other media on this website | [Creative Commons Attribution 4.0 International](#creative-commons-attribution-40-international) (CC BY 4.0) |
+
+All of it is provided as is, without warranty of any kind. The full terms and disclaimers are below.
+
+# Creative Commons Attribution 4.0 International
+
+Unless something is credited otherwise, all the cultural works on this website (writing, photos, illustrations, diagrams, videos and other media) are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You are free to:
+
+* **Share**: copy and redistribute the material in any medium or format, for any purpose, even commercially
+* **Adapt**: remix, transform, and build upon the material, for any purpose, even commercially
+
+As long as you give **attribution**: credit us, link to the license, and say if you made changes. For example:
+
+> "Mothbox" by Digital Naturalism Laboratories (mothbox.org), licensed under CC BY 4.0
+
+This is a summary. The [full legal text of the license](https://creativecommons.org/licenses/by/4.0/legalcode) is what applies, including its disclaimer of warranties and limitation of liability.
+
 # CERN Open Hardware Licence Version 2 - Weakly Reciprocal
 
 Preamble

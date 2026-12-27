@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title }}</title>
+    <link rel="canonical" href="{{ page.redirect_to | absolute_url }}">
+    <meta name="robots" content="noindex">
+    <script>
+      // redirect_hashes (optional) sends old #headings to where they are now.
+      var hashes = {{ page.redirect_hashes | default: empty | jsonify }} || {};
+      var base = "{{ '/' | relative_url }}".replace(/\/$/, "");
+      var to = hashes[location.hash.slice(1)];
+      if (to) to = base + to;
+      else {
+        to = "{{ page.redirect_to | relative_url }}";
+        if (to.indexOf("#") < 0) to += location.hash;
+      }
+      location.replace(to);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url }}"></noscript>
+  </head>
+  <body>
+    <p>This page has moved to <a href="{{ page.redirect_to | relative_url }}">{{ page.redirect_to | absolute_url }}</a></p>
+  </body>
+</html>

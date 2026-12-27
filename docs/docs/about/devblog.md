@@ -5,6 +5,143 @@ parent: About the Mothbox
 has_children: false
 nav_order: 7
 ---
+# 2026 - Dec - 26
+**\[Mothbox\]ing Day! Setting up your Mothbox is super fun now!** *(from our [email newsletter](https://us20.campaign-archive.com/?u=4c29b4f7a39e89dd012b35960&id=2ec41762db))*
+
+<img src="/assets/images/devblog/2026-12-26-01.jpg" width="612" alt="Mothbox display in Debug mode showing the current wifi and a QR code for the webapp" />
+
+Happy \[moth\]Boxing Day! Me and Matt Ziegler and Mothbox user Scripsi have been working hard on some big tweaks to using the Mothbox that make it super easy to set up for first time users!!
+
+## Firmware 6.2.1 - Party with the Webapp!
+
+First, [get the latest firmware for your Mothbox!](https://drive.google.com/drive/u/0/folders/1o3aGB1MZUrNxRoGycFVw_ofUQehrjuqF)
+
+Next, boot your Mothbox in “Debug Mode” (flip the debug mode switch) (new images will take 5 minutes to unpack their OS onto your SD card).
+
+<img src="/assets/images/devblog/2026-12-26-02.jpg" width="612" alt="Mothbox display reading First boot: unpacking disk. This takes a few minutes. Please wait, do not unplug." />
+
+Then you can unlock our new features! Most notably you will be able to set up and test your box with the webapp!
+
+**Mothbox Webapp - Basic Use**
+
+Now when the device starts up in Debug mode, the Mothbox will host its own webapp!
+
+1. With a phone or computer, connect to the wifi hotspot it creates (no password needed - turn your phone on airplane mode if using a phone) OR if you are near a wifi your Mothbox already knows (like Radiosnack or Dinalab), you can skip to step 2!
+
+2. In a browser just type in **“mothbox.local”** (this should work), or type in the url shown on the right side of the e-ink screen, e.g. something like **“10.0.0.1” or “192.168.1.112”**
+
+   <img src="/assets/images/devblog/2026-12-26-03.png" width="612" alt="Browser address bar with http://mothbox.local open on a Mothbox named otroLiron" />
+
+3. Next you will see our webapp where you can adjust all sorts of settings!
+
+   <img src="/assets/images/devblog/2026-12-26-04.png" width="612" alt="Mothbox webapp home page with cards for settings, status, test photo, light test, clock and photos" />
+
+4. The first things to check in the webapp are a) the Mothbox **schedule** (under “Mothbox Settings”)
+
+   <img src="/assets/images/devblog/2026-12-26-05.png" width="612" alt="Schedule section of the Mothbox settings editor with days, wake-up hours and capture window length" />
+
+5. and b) that the **clock is synced.**
+
+   <img src="/assets/images/devblog/2026-12-26-06.png" width="612" alt="Clock page of the webapp comparing the Mothbox's time with the phone's" />
+
+6. Next you can go to the Light tests and check all your attractors are correctly connected.
+
+   <img src="/assets/images/devblog/2026-12-26-07.png" width="612" alt="Light test page with a button for each attractor and the photo flash" />
+
+7. The last thing I would check before a deployment is to **take a test photo**. Click this button and take an example photo that you can even look at to make sure everything is going ok!
+
+8. Finally you can shut down your Mothbox right from the app!
+
+   <img src="/assets/images/devblog/2026-12-26-08.jpg" width="612" alt="Mothbox display reading Shut down: safe to unplug, and when it will wake up by itself" />
+
+With all that ready, your Mothbox will be set for its adventures! Remember to **switch your device out of Debug mode before you deploy**!
+
+(Also remember that you can still change your settings with the internal switches too by flipping the “U” switch to override the schedule to the switch schedule)
+
+**Debug Display helps you get to the Webapp**
+
+If the above instructions seemed difficult at all, the e-paper display now also guides you! There are different screens depending on if it is already connected to a local wifi, or if it is creating its own wifi hotspot!
+
+<img src="/assets/images/devblog/2026-12-26-09.png" width="300" style="border:1px solid #ccc" alt="Debug display on the Mothbox's own hotspot: one QR code to join it and one to open the webapp" />
+
+<img src="/assets/images/devblog/2026-12-26-10.png" width="300" style="border:1px solid #ccc" alt="Debug display on a known wifi: the network's name and a QR code to open the webapp" />
+
+You can just scan these QR codes and you can go straight to your Mothbox settings!
+
+**Party with your Mothbox**
+
+The webapp’s Light test also includes an interactive “Party Mode” where you can diagnose any problems (and dance) with your Mothbox as it cycles through all its lights. You can even control how fast this bright robot flashes at you!
+
+<img src="/assets/images/devblog/2026-12-26-11.png" width="612" alt="Party Mode controls in the webapp: start, slower, faster and run until stopped" />
+
+## Mothboxing in Kenya!
+
+Thanks to support from ABC and Seeedstudio, I will be joining the AI and Biodiversity Change field course at the Mpala Research Center in January! I am looking forward to doing my first biodiversity monitoring in Kenya and seeing what cool bugs we find there while working with students to explore all sorts of new monitoring methods!
+
+## Need a Mothbox? We are on break!
+
+We managed to get as many Mothboxes out before we left Montreal as we could! Right now however, we really need to take a break (and by take a break, I mean travel to 3 countries in January and February). So we personally won’t be able to ship many more for several months!
+
+However, if you need a Mothbox there are some options!
+
+- [Fill out our interest form](https://docs.google.com/forms/d/e/1FAIpQLSfi9uZ_ZCyryR8PCAIEaGi_4bSr2cWwznUFDQ-H5Bb0zSpnWg/viewform?usp=header) and someone from the Open Science Shop groups in the US, France, UK, or maybe even Canada can get back to you if they can help provide some tools!
+- The incredible Niko has some extra Mothbox parts and PCBs in NYC he might be able to get to you!
+- Matt Z inherited extra Mothbox parts and PCBs at Radiosnack in Montreal and might also be able to help get you bits in the New Year!
+- If you are in China, Seeedstudio might be able to help make you some PCBs!
+
+## Chat with Mothboxers around the Globe
+
+Get tips and share your cool devices and bugs with other Mothboxers! This is where the action is:
+
+**Mothbox Chat** [https://matrix.to/#/#mothbox:matrix.org](https://matrix.to/#/#mothbox:matrix.org)
+
+# 2026 - Dec - 12
+**Collaborate on your data easier! Share your data, import and merge! Also tag!** *(from our [email newsletter](https://us20.campaign-archive.com/?u=4c29b4f7a39e89dd012b35960&id=33f5141e9c))*
+
+We are moving fast in our last short time left here in Montreal, so here’s yet another set of quick updates for you!
+
+## Collaborate on your Data in Classify!
+
+[Matt Ziegler](https://matrix.to/#/@mattzig:matrix.org) and I have been working on a way to try to make Classify more collaborative. Not only do you have the ability to export projects easier now, but Matt had a great idea to have an importer feature in Classify.
+
+So two people can work on one project, and then you can import your partner's records, and merge the data!
+
+**How to Share**
+
+So now, you can edit stuff to your heart's content in Classify, then export a smaller dataset to share with a friend who can make their own changes.
+
+<img src="/assets/images/devblog/2026-12-12-01.png" width="612" alt="A project's menu in Classify, with Export zip for a collaborator and Import a collaborator's changes" />
+
+<img src="/assets/images/devblog/2026-12-12-02.png" width="612" alt="Export for a collaborator window: choose sessions, and whether to include images, morphospecies and species lists" />
+
+You can choose what to share with them: all the data including the large originals? Just the thumbnails and labels? You decide! This can mean the difference between a 15GB project to share and a 50MB project.
+
+Then a friend can open your project, and make whatever IDs they want.
+
+<img src="/assets/images/devblog/2026-12-12-03.png" width="612" alt="Change your name window in Classify, listing the people who already worked on the project" />
+
+Then that friend can share their changes back (in an even smaller package: just the records are what needs to get sent back!).
+
+<img src="/assets/images/devblog/2026-12-12-04.png" width="612" alt="Choosing Import a collaborator's changes from a project's menu in Classify" />
+
+You can then take their zip, and import it back into your project! And it will help you merge your data together!
+
+<img src="/assets/images/devblog/2026-12-12-05.png" width="612" alt="Import a collaborator's changes window, asking for the zip or folder they sent back" />
+
+<img src="/assets/images/devblog/2026-12-12-06.png" width="612" alt="Message in Classify: Collaborator's changes merged, 28 identifications and 11 tag changes, with an Undo button" />
+
+Double clicking on any thumbnail will bring up its details and you can even check out its whole history of IDs!
+
+<img src="/assets/images/devblog/2026-12-12-07.png" width="612" alt="Identification history of one insect: the machine's ID, then two people's IDs" />
+
+You can try it out now by just going to [https://classify.mothbox.org/](https://classify.mothbox.org/)
+
+## Organize your data better with Tags!
+
+You can also tag your data in various ways now! Tags are outside of classification and a way to flag other information about your critters. Like maybe you want to Star some cool photos, or mark ones that have multiple bugs in one scene, or anything you want!
+
+<img src="/assets/images/devblog/2026-12-12-08.png" width="612" alt="Classify filtered by tag, showing starred insects and one marked as multiple creatures" />
+
 # 2026 - Dec - 09
 **Awesome New Features: Pseudo Global Shutter. Compatibility with Antenna!** *(from our [email newsletter](https://us20.campaign-archive.com/?u=4c29b4f7a39e89dd012b35960&id=a03ca6d973))*
 
@@ -18,7 +155,7 @@ Thanks to [Seeedstudio and its Opendatalogger](https://opendatalogger.tech/) pro
 
 ## Firmware 6.1.4
 
-Our biggest batch of firmware changes to date! [You can get the latest firmware now here!](https://drive.google.com/drive/u/0/folders/1HC51RJrwnstzZ3-TOukehYv-SQ9xLm6G) This will give your Mothbox the features below!
+Our biggest batch of firmware changes to date! [You can get the latest firmware now here!](https://drive.google.com/drive/u/0/folders/1o3aGB1MZUrNxRoGycFVw_ofUQehrjuqF) This will give your Mothbox the features below!
 
 ## Stop Motion Blur Flat with Pseudo Global Shutter!
 

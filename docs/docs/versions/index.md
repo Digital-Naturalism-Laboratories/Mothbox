@@ -7,7 +7,9 @@ permalink: /docs/versions
 ---
 
 # Earlier Versions
-This just preserves links to older versions of the Mothbox's design files and documentation
+These are the older versions of the Mothbox's design files and documentation. They no longer change.
+
+[Version 5](/archive/v5/) (the docs up to December 2026, before firmware 6.2)
 
 [Version 4.5](https://digital-naturalism-laboratories.github.io/Mothbox4.5/)
 
