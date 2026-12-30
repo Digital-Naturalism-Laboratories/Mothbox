@@ -15,8 +15,15 @@ nav_order: 3
 - [ ] The Mothbox is [set up and tested](/docs/usage/phone_setup/)
 - [ ] The battery is full (the charger's light is green)
 - [ ] A USB drive with free space is plugged into the Raspberry Pi
-- [ ] Packed: Mothbox, target, 4 arms, 4 arm connectors (reusable zip ties, or bolts and nuts), strap, lens wipe, field sheet
-- [ ] Packed if you need it: security chain and lock
+- [ ] Packed:
+    - [ ] Mothbox,
+    - [ ] target,
+    - [ ] 4 arms,
+    - [ ] 4 arm connectors (reusable zip ties, or bolts and nuts),
+    - [ ] tree strap,
+    - [ ] lens wipe,
+    - [ ] field sheet
+    - [ ] Security Chain and lock (if needed)
 
 **In the field**
 
