@@ -7,30 +7,34 @@ nav_order: 2
 
 # Set Up with Your Phone
 
-You can set up a Mothbox from a phone or laptop, with no app to install and no internet. The Mothbox makes its own web pages, and your phone's browser opens them.
+You can set up a Mothbox from a phone or laptop with a browser and you don't even need internet. The Mothbox makes its own web page, and your phone's browser opens them.
 
-This works while the Mothbox is in **Debug mode**: switches ACTIVE and DEBUG on (Pro), or P26 connected to GND (DIY).
+By default, this works while the Mothbox is in **Debug mode**  
+* (Pro) Turn on both ACTIVE and DEBUG switches on,
+* or for (DIY) connect P26 to GND.
 
 ## Connect
 {: #connect }
 
+### No Known Wifi
 If the Mothbox doesn't know any wifi nearby, it makes its own, called `mothbox-` and its name. It has no password. The screen shows two codes:
 
 <img width="400" alt="Screen with two QR codes: one for the wifi, one for the page" src="/assets/images/usage/screen_debug_hotspot.png" />
 
 1. Turn **airplane mode on**, then turn **wifi back on**. Otherwise your phone may notice there is no internet and leave the Mothbox's wifi.
 2. Scan **code 1** to join the wifi. If your phone asks whether to stay connected without internet, say yes.
-3. Scan **code 2** to open the page, or type `http://10.0.0.1` in your browser.
+3. Scan **code 2** to open the page, or type `http://10.0.0.1` or `http://mothbox.local` in your browser.
 
+### Nearby Known Wifi
 If the Mothbox **does** know a wifi that is in range, it joins that one instead, and the screen shows its name. Put your phone on the same wifi and scan code 2. On many networks `http://mothbox.local` works too.
 
 <img width="400" alt="Screen that shows the name of the wifi the Mothbox joined" src="/assets/images/usage/screen_debug_saved_wifi.png" />
 
 {: .note }
 > * The wifi can take up to 2 minutes to appear after the Mothbox starts.
-> * On Android 17 the browser needs permission to talk to nearby devices. If the page never loads, see [Troubleshooting](/docs/usage/troubleshooting/#the-page-wont-load).
+> * If the page never loads, see [Troubleshooting](/docs/usage/troubleshooting/#the-page-wont-load).
 
-You are in when you see this:
+You are in when you see this (in this example our Mothbox's name is "NastyMara"):
 
 <img width="280" alt="Home page of the Mothbox web app" src="/assets/images/usage/app_home.png" />
 
@@ -44,23 +48,24 @@ Open **Mothbox settings**.
 
 <img width="600" alt="The schedule in Mothbox settings" src="/assets/images/usage/settings_schedule.png" />
 
-The normal schedule is every night at **19:00, 21:00, 23:00, 2:00, and 4:00**, for **60 minutes** each time, with a photo every **2 minutes**. It's a good start if you're not sure.
+{: .note }
+> * The default schedule is every night at **19:00, 21:00, 23:00, 2:00, and 4:00**, for **60 minutes** each capture window, with a photo every **2 minutes**. It's a good start if you're not sure.
 
-New settings are used the next time the Mothbox starts. You will restart it at the end. Everything else on this page is explained in [Mothbox Settings](/docs/usage/mothbox_settings/).
+New settings are used the next time the Mothbox starts. You will restart it at the end of this tutorial. Everything else on this page is explained in [Mothbox Settings](/docs/usage/mothbox_settings/).
 
 ## Check the clock
 
-A Mothbox with the wrong time takes photos at the wrong time. Open **Clock**. If the box and your phone don't agree, tap **Set the box's clock to this phone's time**.
+Having your clock set correctly is imperative to your Mothbox working. Open **Clock**. If the box and your phone don't agree, tap **Set the box's clock to this phone's time**.
 
 <img width="280" alt="Clock page" src="/assets/images/usage/app_clock.png" />
 
-When the Mothbox has internet, it sets its own clock.
+When the Mothbox is connected to wifi with internet, it sets its own clock.
 
 ## Test the lights
 
 Open **Light test** and tap each light on and off. **Don't look into the lights:** they are very bright, and ultraviolet (UV) light is mostly invisible. They turn off by themselves.
 
-For the full show, try **Start Party Mode**. It also checks that your power supply can handle all the lights.
+For the full show, try **Start Party Mode**. This also checks that your power supply can handle all the lights rapidly power cycling.
 
 <img width="280" alt="Light test page" src="/assets/images/usage/app_light_test.png" />
 
@@ -73,7 +78,7 @@ Put the target on, open **Take a test photo**, and take one. It may focus first,
 ## Shut it down, and turn Debug off
 {: #finish }
 
-1. Open **Restart or shut down** and choose **Shut down**. Wait until the screen says it is safe to unplug.
+1. Open **Restart or Shut Down** and choose **Shut down**. Wait until the screen says it is safe to unplug.
 
     <img width="400" alt="Screen that says Shut down, safe to unplug" src="/assets/images/usage/screen_shut_down.png" />
 2. Switch **DEBUG off**, and leave **ACTIVE on**. On a DIY, disconnect the jumper wire.
