@@ -6,19 +6,19 @@ parent: External Parts
 nav_order: 0
 ---
 
-The lastest version of the Mothbox has a [3D printable case](https://github.com/Digital-Naturalism-Laboratories/Mothbox_Hardware/tree/main/Mothbox_Pro)! We have been testing it fiercely in the wettest part of the wet season for months in jungles of Panama, and it's held up wonderfully! Nice and dry, easy to use, minimal manual labor! Plus it's cheaper than buying and hacking your own case!
+The latest version of the Mothbox has a [3D printable case](https://github.com/Digital-Naturalism-Laboratories/Mothbox_Hardware/tree/main/Mothbox_Pro)! We have been testing it fiercely in the wettest part of the wet season for months in jungles of Panama, and it's held up wonderfully! Nice and dry, easy to use, minimal manual labor! Plus it's cheaper than buying and hacking your own case!
 
 ![bafyreigxwn7cq5ghlw5eaawb537jzpo2kwqx2pz3c4gti5zpbkwmoganmy](https://github.com/user-attachments/assets/6ffa36f2-7640-4c6a-a232-ff1c20f1e178)
 
 There are currently TWO versions of the Mothbox Case we provide. Both cases are pretty much compatible with each other's electronics and legs.
 
-v 5.1 series (starting since September 2026)
+**v 5.1 series** (starting since September 2026)
 * uses zip ties on the sides to create handles to support hanging
 * uses zip ties on the top to hold the back lid on
 * has been strengthened, lightened, and overall refined since testing the 5.0 series
 <img width="599" height="539" alt="image" src="https://github.com/user-attachments/assets/e46eab6f-ffdf-4b55-b535-de536928223a" />
 
-v 5.0 series (we used between November 2025 and August 2026)
+**v 5.0 series** (we used between November 2025 and August 2026)
 * has flat sides
 *  has holes on top to support hanging
 
@@ -105,22 +105,6 @@ In this tutorial we will show how to assemble the different versions
 
 
 # Outer Shell Assembly
-## Front Acrylic
-Peel off any protective plastic from your clear acrylic.
-<img width="1236" height="927" alt="image" src="https://github.com/user-attachments/assets/7e53fec0-cd3f-49b0-92e4-4dec2cb74a51" />
-
-Lay your front rubber gasket on the front section. (If you are not using the rubber gasket, you can just put the acrylic straight onto the box.)
-
-<img width="1236" height="927" alt="image" src="https://github.com/user-attachments/assets/2b885a02-858c-4376-9865-aac2de77fa0f" />
-
-Put the acrylic on top of that. It make take a little pressure to pop in. Make sure the holes line up correctly.
-<img width="695" height="927" alt="image" src="https://github.com/user-attachments/assets/412cd80c-ae31-42e8-ba77-1aac63f3106c" />
-
-Screw the front plexi to the case. Only screw until the screw is snug. Don't overtighten or you may crack the plexi.
-<img width="695" height="927" alt="image" src="https://github.com/user-attachments/assets/bd0dae42-303e-426c-9796-cc579fe0aa4c" />
-
-Attach all the screws!
-<img width="1236" height="927" alt="image" src="https://github.com/user-attachments/assets/305bbb63-65b0-49a5-92a5-fdf09eb546eb" />
 
 ## Bottom Ports
 There are 2 holes in the case that let you connect to the outside world. Generally they will get used for 
@@ -155,17 +139,48 @@ Most types of sockets though are going to be held in place with our friend, Mr. 
 Surround the port with a thin layer of hot glue. This should hold everything in place pretty well! You can even go over the rubber plug for extra security if you want!
 <img width="683" height="646" alt="image" src="https://github.com/user-attachments/assets/84a65889-5882-4c94-a0bc-dd51f29f288b" />
 
+## Front Acrylic
+Peel off any protective plastic from your clear acrylic.
+<img width="1236" height="927" alt="image" src="https://github.com/user-attachments/assets/7e53fec0-cd3f-49b0-92e4-4dec2cb74a51" />
+
+Lay your front rubber gasket on the front section. (If you are not using the rubber gasket, you can just put the acrylic straight onto the box.)
+
+<img width="1236" height="927" alt="image" src="https://github.com/user-attachments/assets/2b885a02-858c-4376-9865-aac2de77fa0f" />
+
+Put the acrylic on top of that. It make take a little pressure to pop in. Make sure the holes line up correctly.
+<img width="695" height="927" alt="image" src="https://github.com/user-attachments/assets/412cd80c-ae31-42e8-ba77-1aac63f3106c" />
+
+Screw the front plexi to the case. Only screw until the screw is snug. Don't overtighten or you may crack the plexi.
+<img width="695" height="927" alt="image" src="https://github.com/user-attachments/assets/bd0dae42-303e-426c-9796-cc579fe0aa4c" />
+
+Attach all the screws!
+<img width="1236" height="927" alt="image" src="https://github.com/user-attachments/assets/305bbb63-65b0-49a5-92a5-fdf09eb546eb" />
+
+
+
 ## Back Lid + Gasket
 (Skip this step if you are not using the gasket)
+
+In version 5.1, the backlid has a little groove that holds the gasket in place. So you can just line up the gasket, slide your finger around the edge to push it in, and you are set!
+
+
+### Earlier versions
+For earlier versions, you might need to secure the gasket in place with some glue
 <img width="608" height="768" alt="image" src="https://github.com/user-attachments/assets/8018775d-ea96-4e75-9e3b-2e86dfab11d0" />
 
 Collect the Back lid and the back gasket. Lay the gasket into the lid to make sure it lines up in the correct orientation.
-<img width="1247" height="935" alt="image" src="https://github.com/user-attachments/assets/cafc48ef-7933-400a-b98c-c5fdbf6e2040" />
+<img  height="400" alt="image" src="https://github.com/user-attachments/assets/cafc48ef-7933-400a-b98c-c5fdbf6e2040" />
 
 With a hot glue gun, add TINY drops of glue to the corners of the gasket to help hold it in place. 
-<img width="701" height="935" alt="image" src="https://github.com/user-attachments/assets/63575c18-9b2a-4a82-b29c-d666e58b7b1c" />
+<img  height="400" alt="image" src="https://github.com/user-attachments/assets/63575c18-9b2a-4a82-b29c-d666e58b7b1c" />
 Press down firmly to make sure there's no raised areas where you added the glue.
-<img width="699" height="679" alt="image" src="https://github.com/user-attachments/assets/c67ce360-249e-42f1-a416-7c2720eeae1d" />
+<img  height="400" alt="image" src="https://github.com/user-attachments/assets/c67ce360-249e-42f1-a416-7c2720eeae1d" />
+
+# Connect Utility Zip Ties (v5.1)
+For v5.1 we have extra attachment points on the sides to better support the mothbox and give it extra features (like a bonus roof).
+First collect a set of long, sturdy zip ties.
+
+<img width="2322" height="1742" alt="image" src="https://github.com/user-attachments/assets/dfd46622-1fda-43b6-8493-cfde7f9dd996" />
 
 
 ## Front lid
