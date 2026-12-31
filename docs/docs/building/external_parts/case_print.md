@@ -170,19 +170,35 @@ For earlier versions, you might need to secure the gasket in place with some glu
 <img width="608" height="768" alt="image" src="https://github.com/user-attachments/assets/8018775d-ea96-4e75-9e3b-2e86dfab11d0" />
 
 Collect the Back lid and the back gasket. Lay the gasket into the lid to make sure it lines up in the correct orientation.
+
 <img  height="400" alt="image" src="https://github.com/user-attachments/assets/cafc48ef-7933-400a-b98c-c5fdbf6e2040" />
 
-With a hot glue gun, add TINY drops of glue to the corners of the gasket to help hold it in place. 
+With a hot glue gun, add TINY drops of glue to the corners of the gasket to help hold it in place.
+
 <img  height="400" alt="image" src="https://github.com/user-attachments/assets/63575c18-9b2a-4a82-b29c-d666e58b7b1c" />
+
 Press down firmly to make sure there's no raised areas where you added the glue.
+
 <img  height="400" alt="image" src="https://github.com/user-attachments/assets/c67ce360-249e-42f1-a416-7c2720eeae1d" />
 
 # Connect Utility Zip Ties (v5.1)
 For v5.1 we have extra attachment points on the sides to better support the mothbox and give it extra features (like a bonus roof).
 First collect a set of long, sturdy zip ties.
 
-<img width="2322" height="1742" alt="image" src="https://github.com/user-attachments/assets/dfd46622-1fda-43b6-8493-cfde7f9dd996" />
+<img width="822"  alt="image" src="https://github.com/user-attachments/assets/dfd46622-1fda-43b6-8493-cfde7f9dd996" />
 
+Load two long ones in the sides of your mothbox in opposing directions.
+
+<img width="1099" height="544" alt="image" src="https://github.com/user-attachments/assets/5e5ce7be-e5ec-4892-a715-e35a47fa3daa" />
+
+Connect the bottom ties
+<img width="611" height="779" alt="image" src="https://github.com/user-attachments/assets/a4cccf02-24b9-4283-8665-12bf22d13dba" />
+
+Gently connect the top ties with a big open loop (this is what you can use as a handle for your mothbox).
+
+<img width="1310" height="1746" alt="image" src="https://github.com/user-attachments/assets/289505c6-adff-4734-be2e-7f634a4790ab" />
+
+Repeat for the other side!
 
 ## Front lid
 
