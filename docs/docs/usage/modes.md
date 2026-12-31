@@ -18,11 +18,11 @@ The switches decide which mode the Mothbox is in. It reads them when it starts, 
 
 | Mode | On a Pro | On a DIY | What it does |
 |:--|:--|:--|:--|
-| **Off** | ACTIVE off | P27 to GND | Nothing at all, not even a blink. For charging and storage |
+| **Off** | ACTIVE off | P27 to GND | Keeps the Mothbox off! Not even a blink. For charging and storage |
 | **Active** | ACTIVE on | No wires | Takes photos on schedule, and sleeps in between. While it sleeps, the screen says **STANDBY**. Wifi is off |
-| **Debug** | ACTIVE + DEBUG on | P26 to GND | Stays awake with wifi on, so you can [set it up and test it](/docs/usage/phone_setup/). No scheduled photos |
+| **Debug** | ACTIVE + DEBUG on | P26 to GND | Stays awake with wifi on, so you can [set it up and test it](/docs/usage/phone_setup/). No scheduled photos. This is the mode that [runs the webapp](https://mothbox.org/docs/usage/phone_setup/) that lets you configure everything. |
 | **Party** | ACTIVE + DEBUG + C1 on | Not available | Cycles through all the lights. Wifi is on |
-| **HI POWER** | ACTIVE + HI on | [A setting](/docs/usage/station/) | Takes photos on schedule, but never sleeps and keeps its wifi on, so it can upload them. For places with constant power |
+| **HI POWER** | ACTIVE + HI on | [Manually toggle a setting](/docs/usage/station/) | Takes photos on schedule, but never sleeps and keeps its wifi on so it can upload them. For places with constant power and internet |
 
 If DEBUG and HI are both on, DEBUG wins.
 
