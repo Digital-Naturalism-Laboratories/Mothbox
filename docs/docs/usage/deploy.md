@@ -53,7 +53,7 @@ Put the front and back lids on to protect the box while you travel. For a long t
 
 <img width="400" alt="Putting a lid on the Mothbox" src="https://github.com/user-attachments/assets/cfd55cb9-fc28-42e4-a2fd-a72884074ca2" />
 
-**On a DIY:** add a packet of silica gel inside the box to keep it dry.
+**Optional** add a packet of silica gel inside the box to keep it dry.
 
 <img width="300" alt="Silica gel packets in a Mothbox DIY" src="https://github.com/user-attachments/assets/283e14c9-1908-43c5-a036-ab7a771751cf" />
 
@@ -118,6 +118,6 @@ Your photos aren't useful if you don't know where they came from! Write down whe
 * [Print a sheet to take with you](https://drive.google.com/file/d/1Qup4S7lnafGi4H0VY2vz-h7c9UYbge10/view?usp=drive_link)
 * [A form already filled in for Panama](https://docs.google.com/forms/d/e/1FAIpQLSdtyvTUa9q-wIMjUjjW5S2-CFNQKzcaZLGq95XJG2XJVAWLLg/viewform?usp=pp_url&entry.1104269680=4.15&entry.843642143=White+felt+/+Fieltro+blanco&entry.123854981=programA+(19;21;23;2;4)&entry.953889331=Panama&entry.1661969381=1.5&entry.1081287715=Mothbeam+v2&entry.1268323211=internal+-+top+of+box&entry.766401184=Internal+USB)
 
-## Many Mothboxes?
+## Many Mothboxes? Create an Inventory
 
-If you have more than about 4, keep a list of them. Field equipment gets lost, forgotten, or busted up. Here is [an example of how we organize ours](https://docs.google.com/spreadsheets/d/1W60RJSNnirpbALVyalLmYodYBUhqQkD_vb8ZOFOarns/edit?usp=sharing).
+If you have more than about 4, keep a inventory list of them. Field equipment gets lost, forgotten, or busted up. Here is [an example of how we organize ours](https://docs.google.com/spreadsheets/d/1W60RJSNnirpbALVyalLmYodYBUhqQkD_vb8ZOFOarns/edit?usp=sharing).
