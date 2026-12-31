@@ -20,7 +20,7 @@ BUT maybe you want a SUPER POWERED Mothbox that can last even longer?! Or you wa
 One of the most important factors for your Mothbox's battery life is the brightness levels of the Mothbeams (attractor lights). You can adjust the brightness levels by flipping the tiny switches on the front of the Mothbeams.
 
 
-In our testing with the regular Mothbox battery (Talentcell PB1202b 12v), 2-minute photo intervals:
+In our testing a Mothbox Pro with the regular battery (Talentcell PB1202b 12v), at 2-minute photo intervals:
 
 * With the standard two Mothbeams, 1 switch flipped on each (nominally 70 mA), they run about 14 hours.
 
