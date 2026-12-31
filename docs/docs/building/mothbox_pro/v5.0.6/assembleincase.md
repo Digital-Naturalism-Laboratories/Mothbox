@@ -102,6 +102,12 @@ Plug this wire into the "In" port on your battery
 You can double check that your wiring is good by plugging the external charger into the bottom of the box and seeing if the light on the charger changes to red (indicating it's charging).
 <img width="678" height="750" alt="image" src="https://github.com/user-attachments/assets/6bdad7f5-3956-4194-9be2-cc4197b4f5c9" />
 
+## Stow your switch flipper
+The latest version of the chassis even has a handy feature to stow your switch flipper for later use!
+
+<img width="232" alt="image" src="https://github.com/user-attachments/assets/01500322-d5c9-4453-a6e9-aa818efd0326" />
+<img width="232" alt="image" src="https://github.com/user-attachments/assets/eac4b097-bfbf-4060-be6a-782f8062f496" />
+
 
 ## Connect the External Attractor Port (Optional)
 You can hook up your external attractor port to the PCB quite easily.
