@@ -12,9 +12,32 @@ BUT maybe you want a SUPER POWERED Mothbox that can last even longer?! Or you wa
 
 
 
-# Add Extra Lithium Talentcell Batteries
+# Brightness levels and battery life
 
-This is quite an easy addition; much more lightweight and portable than car batteries or large solar batteries. You can just plug a DC barrel jack cable from the output of one Talentcell battery to the input port of another! Easy as that! You just need to make sure that both batteries are fully charged.
+{: .important }
+> The MothBeams' brightness levels have a huge impact on battery life!
+
+One of the most important factors for your Mothbox's battery life is the brightness levels of the Mothbeams (attractor lights). You can adjust the brightness levels by flipping the tiny switches on the front of the Mothbeams.
+
+
+In our testing with the regular Mothbox battery (Talentcell PB1202b 12v), 2-minute photo intervals:
+
+* With the standard two Mothbeams, 1 switch flipped on each (nominally 70 mA), they run about 14 hours.
+
+* Two Mothbeams, 0 switches flipped (10 mA): a Mothbox can last 26 hours. 
+
+* Just one mothbeam: 32 hours
+
+
+
+
+
+
+
+
+# Add Extra Talentcell Lithium Batteries
+
+Extra Talentcell batteries are an easy addition; much more lightweight and portable than car batteries or large solar batteries. You can just plug a DC barrel jack cable from the output of one Talentcell battery to the input port of another! Easy as that! You just need to make sure that both batteries are fully charged.
 
 {: .important }
 > All batteries need to be fully charged if you connect them.
@@ -145,9 +168,7 @@ There are many videos and tutorials online for setting up a simple solar battery
 
 You can connect your Mothbox directly to your solar charge controller by wiring the Mothbox "RAW INPUT" terminals to the charge controller's "DC-out" or "load" pins. (This is better than connecting the Mothbox directly to the battery terminals, because it prevents over-discharging the battery.)
 
-You can use any suitable waterproof connectors to connect the solar panel to the regulator. We recommend MC4 connectors for longer-term installations; they are the most common power connectors for solar panels; they are waterproof and easily available around the world; but they are not designed for frequent connection/disconnection cycles. If you will be connecting and disconnecting frequently, like for portable setups, we recommend Anderson or XYZ connectors, which are waterproof but not easily available in many parts of the world.
-
-# TODO: what was that waterproof barrel jack connector?
+You can use any suitable waterproof connectors to connect the solar panel and Mothbox to the charge controller. MC4 connectors are the most common power connectors for solar panels; they are waterproof and easily available around the world; (but they are not designed for frequent connection/disconnection cycles). M12 connectors can also be handy for connecting your Mothbox to power (or you can also use MC4).
 
 
 
@@ -174,20 +195,6 @@ It is still necessary to have a battery in the Mothbox when powering it over eth
 There are several types of power-over-ethernet. We recommend using Power-Over-Ethernet + (PoE+), also known as IEEE 802.3at. This delivers much more power than the first generation PoE (802.3af), making it much easier to run the Mothbox, while the parts are still fairly cheap and easy to find.
 
 To charge the battery via PoE+, you need a PoE+ splitter to separate the power from the Cat5 or Cat6 line, and a voltage step-up or step-down converter to match the Talentcell PB1202b's charging input requirements (12.6V). For instance, you can get a 24V PoE+ splitter, and use an adjustable XL4016 module to step it down to 12.6V to charge the battery. 
-
-
-# Brightness levels and battery life
-
-{: .important }
-> The MothBeams' brightness majorly impacts battery life!
-
-In our experience with the regular Talentcell PB1202b 12v in the Mothbox Pro on a full charge:
-
-* With two Mothbeams and all their switches turned off; the Mothbox can run for over 20-22 hours ;
-
-* With two Mothbeams each having one switch (#4) turned on, the light is much brighter, but the Mothbox only tends to run around 8-9 hours.
-
-
 
 
 
