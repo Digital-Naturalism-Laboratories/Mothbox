@@ -25,7 +25,7 @@ Then switch **ACTIVE off**, so the Mothbox doesn't wake up in your bag or while 
 <img width="400" alt="The Active switch" src="https://github.com/user-attachments/assets/1e3fd093-79c2-479c-9cc8-8c40408beb15" />
 
 {: .important }
-> If the lights are on, the Mothbox may be saving a photo. Wait until it is asleep before you take out the battery, the SD card, or the USB drive. The light on the Raspberry Pi is **green** when it is awake and **red** when it is asleep.
+> If the Pi's led lights are flashing green, the Mothbox may be saving a photo. Wait until it is asleep (led is red or off) before you turn off the battery, the SD card, or the USB drive. The light on the Raspberry Pi is **green** when it is awake and **red** when it is asleep.
 
 ## Copy your photos
 {: #copy }
@@ -59,13 +59,13 @@ The photos are on the SD card. There are two ways to get them:
 {: #charge }
 
 1. Make sure the battery's own switch is **ON**.
-2. Plug in the **Mothbox charger**. Red means charging, green means full. It usually takes several hours.
+2. Plug in the **Mothbox charger**. Red means charging, green means full. It usually takes several hours. (About 6 hours for a full charge)
 
     <img width="500" alt="Charger with a red light, and with a green light" src="https://github.com/user-attachments/assets/89c8d0fb-9d72-4c14-9f52-55b8ca5f633e" />
 
 <img width="500" alt="A Mothbox charging" src="https://github.com/user-attachments/assets/e69c277b-6307-4610-b9fa-30587b3bcec1" />
 
-* 12 V batteries use the **black** charger, and 24 V batteries use the **white** one. Not sure? [See how to tell them apart](/docs/usage/troubleshooting/#battery-voltage).
+* For common **Talentcell batteries**, 12 V batteries use the **black** charger, and 24 V batteries use the **white** one. Not sure? [See how to tell them apart](/docs/usage/troubleshooting/#battery-voltage).
 * Don't charge batteries that are connected to each other in parallel. [Here is why](/docs/usage/troubleshooting/#parallel).
 
 ## What's next?
