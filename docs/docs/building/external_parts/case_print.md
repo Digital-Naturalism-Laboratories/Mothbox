@@ -16,11 +16,12 @@ There are currently TWO versions of the Mothbox Case we provide. Both cases are 
 * uses zip ties on the sides to create handles to support hanging
 * uses zip ties on the top to hold the back lid on
 * has been strengthened, lightened, and overall refined since testing the 5.0 series
+* The front lid is sturdier, and can be flipped over the top when deployed to act as an extra rain guard / heat shield
 <img width="599" height="539" alt="image" src="https://github.com/user-attachments/assets/e46eab6f-ffdf-4b55-b535-de536928223a" />
 
 **v 5.0 series** (we used between November 2025 and August 2026)
 * has flat sides
-*  has holes on top to support hanging
+* has holes on top to support hanging
 
 <img width="312" height="298" alt="image" src="https://github.com/user-attachments/assets/0dc30910-8434-4f52-8a92-1090599d83a5" />
 
@@ -184,6 +185,28 @@ First collect a set of long, sturdy zip ties.
 
 
 ## Front lid
+
+### (5.1 Lid) Connect with Zip ties for Flip Up Protection
+Use some sturdy, wide, zip ties to connect the front holes of the lid to the top of the box.
+
+<img width="546" alt="image" src="https://github.com/user-attachments/assets/13528620-7c71-46c5-9668-10bbca8dbd8f" />
+
+if you leave the tails of the zip ties connecting to the top of the back lid to the box long, then you can bend the front lid over when it is deployed and the lid works like an extra defense against the elements!
+<img width="532" alt="image" src="https://github.com/user-attachments/assets/38c97966-b5ed-4d83-afab-b8f56032c3f3" />
+
+<img width="719" height="772" alt="image" src="https://github.com/user-attachments/assets/ef662c04-bf58-48f2-b39f-27f364d134ad" />
+
+When you are travelling, you can use more ties, or reusable zips to secure the bottom of the lid and protect the plexi.
+
+
+<img width="506" alt="image" src="https://github.com/user-attachments/assets/4d06d769-cd27-4f45-a64f-da82fc111258" />
+
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/a6c545a3-6aa6-45fd-b9b9-94973724ef6d" />
+
+<img width="611" alt="image" src="https://github.com/user-attachments/assets/90f45e78-4de6-4f28-abcd-63d2b9119680" />
+
+
+### (Older Models)
 There's not really anything you need to do for the front lid. Just print it out and pop it on! It's just to protect the front plexiglass when transporting!
 <img width="1247" height="935" alt="image" src="https://github.com/user-attachments/assets/53296bab-a2d4-4180-82b2-ae5ac45b0c52" />
 
