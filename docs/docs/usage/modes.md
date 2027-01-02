@@ -118,8 +118,10 @@ A black bar at the bottom means something needs your attention:
 | **CLOCK LOST - SET TIME** | The clock lost power. [Set it with your phone](/docs/usage/phone_setup/#check-the-clock) |
 | **NO CLOCK BATTERY** or **CLOCK BATTERY LOW** | [Check or replace the coin cell](/docs/usage/troubleshooting/#coin-cell) |
 | **REGULAR CELL? NOT CHARGING** or **CLOCK CHARGING NOT SET** | The coin cell may not match your settings. [See coin cells](/docs/usage/troubleshooting/#coin-cell) |
-| **SETTING ERROR: rtc_battery** | Choose the [kind of coin cell](/docs/usage/mothbox_settings/#identity) again |
+| **SETTING ERROR: rtc_battery** | Choose the [kind of coin cell](/docs/usage/mothbox_settings/#device) again |
 | **SCHEDULE ERROR: hour** (or another setting) | That setting has a mistake in it. The Mothbox uses the normal value until you fix it in [Mothbox Settings](/docs/usage/mothbox_settings/) |
+| **LOW BATTERY: OFF UNTIL 10.5V** | The [low battery shutoff](/docs/usage/mothbox_settings/#low-battery) turned it off. Charge the battery. It runs again by itself at the next scheduled time after the battery reaches that voltage |
+| **NO VOLTAGE SENSOR** | The low battery shutoff is on, but this Mothbox can't measure its battery. It keeps running without the protection |
 | **SD FREE -- LOW!** | Copy your photos off, and check that the USB drive works |
 
 ## The Mothbox's name

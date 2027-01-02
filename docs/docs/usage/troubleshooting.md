@@ -27,6 +27,8 @@ Can't find your problem here? Look in the [GitHub issues](https://github.com/Dig
 
 That's normal in [Active mode](/docs/usage/modes/) when it isn't time to take photos yet. It checks everything, blinks twice, and goes to sleep. If you want it to stay awake, use Debug mode.
 
+If the screen says **LOW BATTERY: OFF UNTIL**, the [low battery shutoff](/docs/usage/mothbox_settings/#low-battery) is on, and the battery needs charging.
+
 If it turns off without any blinks, ACTIVE is off.
 
 ## It blinks twice quickly
@@ -84,7 +86,7 @@ Save it, eject the card, and put it back.
 
 A small coin cell keeps the Mothbox's clock running when the battery is off. Without it, the Mothbox forgets the time and doesn't wake up when it should.
 
-There are two kinds, and [the setting](/docs/usage/mothbox_settings/#identity) must match the one in your Mothbox. The name is printed on the metal:
+There are two kinds, and [the setting](/docs/usage/mothbox_settings/#device) must match the one in your Mothbox. The name is printed on the metal:
 
 * **Rechargeable:** ML2020 or ML2032. The Mothbox charges it.
 * **Regular:** CR2032. It must **never** be charged, because it can swell or leak.
